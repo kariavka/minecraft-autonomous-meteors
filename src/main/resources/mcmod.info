@@ -1,0 +1,16 @@
+[
+    {
+        "modid": "autonomousmeteors",
+        "name": "Autonomous Meteors",
+        "description": "Enables autonomous meteor spawning in chunk-loaded areas without requiring player presence.",
+        "version": "1.0.0",
+        "mcversion": "1.12.2",
+        "url": "https://github.com/kariavka/minecraft-autonomous-meteors",
+        "updateUrl": "",
+        "authorList": ["Artem Kariavka"],
+        "credits": "",
+        "logoFile": "",
+        "screenshots": [],
+        "dependencies": []
+    }
+]
