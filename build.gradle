@@ -28,19 +28,26 @@ minecraft {
     }
 }
 
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+}
+
 dependencies {
     minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+    implementation fg.deobf('local:Galacticraft-1.12.2:4.0.7')
 }
 
 jar {
     manifest {
         attributes([
-            "Specification-Title": "autonomousmeteors",
-            "Specification-Vendor": "kariavka",
-            "Specification-Version": "1",
-            "Implementation-Title": "Autonomous Meteors",
-            "Implementation-Version": "${version}",
-            "Implementation-Vendor": "kariavka"
+            'Specification-Title': 'autonomousmeteors',
+            'Specification-Vendor': 'kariavka',
+            'Specification-Version': '1',
+            'Implementation-Title': 'Autonomous Meteors',
+            'Implementation-Version': "${version}",
+            'Implementation-Vendor': 'kariavka'
         ])
     }
 }
