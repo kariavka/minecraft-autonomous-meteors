@@ -20,6 +20,7 @@ public class AutonomousMeteors {
     @Mod.EventHandler
     public void init(FMLInitializationEvent event) {
         MinecraftForge.EVENT_BUS.register(new ChunkLoaderMonitor());
+        MinecraftForge.EVENT_BUS.register(new MeteorSpawner());
         LOGGER.info("{} {} initialized", NAME, VERSION);
         LOGGER.info("Galacticraft integration initialized");
         LOGGER.info("Meteor entity: {}", EntityMeteor.class.getName());
